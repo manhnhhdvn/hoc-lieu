@@ -4,35 +4,52 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fff9eb">
-<meta name="description" content="Tìm và xem thử worksheet, slide bài giảng tiếng Anh cho học sinh tiểu học theo chủ đề, lớp và trình độ.">
-<meta property="og:title" content="English Worksheet World | Thư viện học liệu tiếng Anh">
-<meta property="og:description" content="Xem thử phiếu bài tập và slide bài giảng theo chủ đề, lớp và trình độ.">
+<meta name="description" content="Teacher Hellen giới thiệu học liệu tiếng Anh tiểu học và thời khoá biểu các lớp.">
+<meta property="og:title" content="Teacher Hellen">
+<meta property="og:description" content="Teacher Hellen giới thiệu học liệu tiếng Anh tiểu học và thời khoá biểu các lớp.">
 <meta property="og:image" content="https://manhnhhdvn.github.io/hoc-lieu/fox.webp">
 <meta name="referrer" content="no-referrer">
-<title>Thư viện học liệu tiếng Anh | English Worksheet World</title>
+<title>Teacher Hellen</title>
 <link rel="icon" href="./book.svg">
-  <script type="module" crossorigin src="./assets/index-DDP6efov.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DJ95ETDV.css">
+  <script type="module" crossorigin src="./assets/index-B_EgbqWX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BYYUynSF.css">
 </head>
 <body>
-<a class="skip" href="#library">Đến danh mục</a>
+<a class="skip" href="#main">Đến nội dung chính</a>
 <header><div class="wrap bar">
-<a class="brand" href="./"><img src="./book.svg" width="43" height="43" alt=""><span>English Worksheet <b>World</b></span></a>
+<a class="brand" href="./"><img src="./book.svg" width="43" height="43" alt=""><span>Teacher <b>Hellen</b></span></a>
 <nav aria-label="Điều hướng chính">
-<button id="home" aria-pressed="true"><i data-icon="LibraryBig"></i>Thư viện</button>
-<button id="saved" aria-pressed="false" aria-label="Đã lưu"><i data-icon="Bookmark"></i><span>Đã lưu</span><small hidden></small></button>
+<button type="button" id="landing-nav" aria-pressed="true"><i data-icon="House"></i>Trang chủ</button>
+<button type="button" id="home" aria-pressed="false"><i data-icon="LibraryBig"></i>Học liệu</button>
+<button type="button" id="schedule-nav" aria-pressed="false"><i data-icon="CalendarDays"></i>Thời khoá biểu</button>
+<button type="button" id="saved" aria-pressed="false" aria-label="Đã lưu"><i data-icon="Bookmark"></i><span>Đã lưu</span><small aria-hidden="true" hidden></small></button>
 </nav>
 <div class="contacts"><a class="facebook" aria-label="Facebook" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/ceruleanguyen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2065dc"/><path d="M13.9 24v-9h3l.5-3.5h-3.5v-2c0-1 .35-1.9 1.96-1.9h1.65V4.55a20 20 0 0 0-2.8-.25c-2.98 0-4.8 1.76-4.8 5.02v2.18h-3V15h3v9z" fill="white"/></svg></a>
 <a class="primary" href="mailto:Englishworksheetworld@gmail.com"><i data-icon="Mail"></i>Liên hệ</a></div>
 </div></header>
-<main>
+<main id="main" tabindex="-1">
+<div id="landing">
+<section class="hero"><div class="wrap intro">
+<div class="lead">
+<h1>Teacher <span>Hellen<svg aria-hidden="true" viewBox="0 0 288 17" preserveAspectRatio="none"><path d="M3 13 Q107 -3 282 10 Q288 12 282 14 Q144 6 5 17Z" fill="#ffc542"/></svg></span></h1>
+<p>Chào mừng bạn đến với lớp học tiếng Anh của cô Hellen! Xem học liệu tiểu học và thời khoá biểu tại đây.</p>
+<div class="landing-actions"><button type="button" class="primary" id="browse"><i data-icon="LibraryBig"></i>Xem học liệu</button><button type="button" id="view-schedule"><i data-icon="CalendarDays"></i>Xem thời khoá biểu</button></div>
+</div>
+<img class="fox" src="./fox.webp" alt="" fetchpriority="high" width="1100" height="555">
+</div></section>
+<section class="wrap featured" aria-labelledby="featured-heading">
+<div class="section-heading"><h2 id="featured-heading">Học liệu nổi bật</h2><button type="button" id="all-resources">Xem tất cả học liệu<i data-icon="ArrowRight"></i></button></div>
+<div id="featured-grid"></div>
+</section>
+</div>
+<div id="resources" hidden>
 <section class="hero"><div class="wrap intro">
 <div class="lead">
 <h1>Học liệu <span>tiếng Anh<svg aria-hidden="true" viewBox="0 0 288 17" preserveAspectRatio="none"><path d="M3 13 Q107 -3 282 10 Q288 12 282 14 Q144 6 5 17Z" fill="#ffc542"/></svg></span></h1>
 <p>Worksheet và slide bài giảng dành cho học sinh tiểu học.</p>
 <form role="search" id="find"><i data-icon="Search"></i><input type="search" id="search" maxlength="100" aria-label="Tìm học liệu" placeholder="Tìm chủ đề, từ vựng, bài học..." autocomplete="off"><button id="clear-search" type="button" aria-label="Xoá từ khoá" hidden><i data-icon="X"></i></button><button class="primary" aria-label="Tìm kiếm"><span>Tìm kiếm</span><i data-icon="Search"></i></button></form>
 </div>
-<img class="fox" src="./fox.webp" alt="" fetchpriority="high" width="1100" height="555">
+<img class="fox" src="./fox.webp" alt="" loading="lazy" width="1100" height="555">
 </div></section>
 <section id="library" class="wrap" aria-label="Danh mục học liệu" tabindex="-1">
 <div class="tools">
@@ -51,8 +68,26 @@
 <div id="empty" hidden><i data-icon="SearchX"></i><h3></h3><p></p><button id="reset" class="primary">Xem tất cả học liệu</button></div>
 <div id="pages" role="navigation" aria-label="Phân trang"></div>
 </section>
+</div>
+<section id="schedule" class="wrap" aria-labelledby="schedule-title" hidden>
+<div class="schedule-header">
+<h1 id="schedule-title">Thời khoá biểu</h1>
+<div class="calendar-controls" role="group" aria-label="Chọn tuần">
+<button type="button" id="prev-week" aria-label="Tuần trước"><i data-icon="ChevronLeft"></i></button>
+<button type="button" id="today">Hôm nay</button>
+<button type="button" id="next-week" aria-label="Tuần sau"><i data-icon="ChevronRight"></i></button>
+</div>
+</div>
+<h2 id="week-label" aria-live="polite"></h2>
+<div class="week-grid"></div>
+<div class="schedule-empty">
+<i data-icon="CalendarDays"></i>
+<h3>Chưa có thời khoá biểu</h3>
+<p>Lịch học sẽ hiển thị tại đây khi được cập nhật.</p>
+</div>
+</section>
 </main>
-<footer><div class="wrap"><div><strong>English Worksheet World</strong><p>Liên hệ để nhận tài liệu đầy đủ.</p></div>
+<footer><div class="wrap"><div><strong>Teacher Hellen</strong><p>Liên hệ về học liệu và lịch học.</p></div>
 <a href="mailto:Englishworksheetworld@gmail.com"><i data-icon="Mail"></i>Englishworksheetworld@gmail.com</a><a target="_blank" href="https://www.facebook.com/ceruleanguyen" rel="noopener noreferrer">Facebook<i data-icon="ArrowUpRight"></i></a>
 </div></footer>
 <dialog id="preview" aria-labelledby="name"><div class="viewer">
@@ -65,5 +100,5 @@
 </div>
 </div><div class="toast" role="status" hidden></div></dialog>
 <div class="toast" role="status" hidden></div>
-<noscript>Vui lòng bật JavaScript để xem danh mục. Liên hệ Englishworksheetworld@gmail.com để được hỗ trợ.</noscript>
+<noscript>Vui lòng bật JavaScript để xem học liệu và thời khoá biểu. Liên hệ Englishworksheetworld@gmail.com để được hỗ trợ.</noscript>
 </body></html>
