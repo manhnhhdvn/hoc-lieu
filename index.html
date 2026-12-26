@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fff9eb">
-<meta name="description" content="Teacher Hellen giới thiệu học liệu tiếng Anh tiểu học và thời khoá biểu các lớp.">
-<meta property="og:title" content="Teacher Hellen">
-<meta property="og:description" content="Teacher Hellen giới thiệu học liệu tiếng Anh tiểu học và thời khoá biểu các lớp.">
+<meta name="description" content="Teacher Helen giới thiệu học liệu tiếng Anh tiểu học và thời khoá biểu các lớp.">
+<meta property="og:title" content="Teacher Helen">
+<meta property="og:description" content="Teacher Helen giới thiệu học liệu tiếng Anh tiểu học và thời khoá biểu các lớp.">
 <meta property="og:image" content="https://manhnhhdvn.github.io/hoc-lieu/fox.webp">
 <meta name="referrer" content="no-referrer">
-<title>Teacher Hellen</title>
+<title>Teacher Helen</title>
 <link rel="icon" href="./book.svg">
-  <script type="module" crossorigin src="./assets/index-B_EgbqWX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BYYUynSF.css">
+  <script type="module" crossorigin src="./assets/index-DILLKQyX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CYQWgKIg.css">
 </head>
 <body>
 <a class="skip" href="#main">Đến nội dung chính</a>
 <header><div class="wrap bar">
-<a class="brand" href="./"><img src="./book.svg" width="43" height="43" alt=""><span>Teacher <b>Hellen</b></span></a>
+<a class="brand" href="./"><img src="./book.svg" width="43" height="43" alt=""><span>Teacher <b>Helen</b></span></a>
 <nav aria-label="Điều hướng chính">
 <button type="button" id="landing-nav" aria-pressed="true"><i data-icon="House"></i>Trang chủ</button>
 <button type="button" id="home" aria-pressed="false"><i data-icon="LibraryBig"></i>Học liệu</button>
@@ -31,14 +31,15 @@
 <div id="landing">
 <section class="hero"><div class="wrap intro">
 <div class="lead">
-<h1>Teacher <span>Hellen<svg aria-hidden="true" viewBox="0 0 288 17" preserveAspectRatio="none"><path d="M3 13 Q107 -3 282 10 Q288 12 282 14 Q144 6 5 17Z" fill="#ffc542"/></svg></span></h1>
-<p>Chào mừng bạn đến với lớp học tiếng Anh của cô Hellen! Xem học liệu tiểu học và thời khoá biểu tại đây.</p>
+<h1>Teacher <span>Helen<svg aria-hidden="true" viewBox="0 0 288 17" preserveAspectRatio="none"><path d="M3 13 Q107 -3 282 10 Q288 12 282 14 Q144 6 5 17Z" fill="#ffc542"/></svg></span></h1>
+<p>Chào mừng bạn đến với lớp học tiếng Anh của cô Helen! Xem học liệu tiểu học và thời khoá biểu tại đây.</p>
 <div class="landing-actions"><button type="button" class="primary" id="browse"><i data-icon="LibraryBig"></i>Xem học liệu</button><button type="button" id="view-schedule"><i data-icon="CalendarDays"></i>Xem thời khoá biểu</button></div>
 </div>
 <img class="fox" src="./fox.webp" alt="" fetchpriority="high" width="1100" height="555">
 </div></section>
 <section class="wrap featured" aria-labelledby="featured-heading">
 <div class="section-heading"><h2 id="featured-heading">Học liệu nổi bật</h2><button type="button" id="all-resources">Xem tất cả học liệu<i data-icon="ArrowRight"></i></button></div>
+<p class="btbt-note">BTBT là bài tập bổ trợ.</p>
 <div id="featured-grid"></div>
 </section>
 </div>
@@ -46,7 +47,7 @@
 <section class="hero"><div class="wrap intro">
 <div class="lead">
 <h1>Học liệu <span>tiếng Anh<svg aria-hidden="true" viewBox="0 0 288 17" preserveAspectRatio="none"><path d="M3 13 Q107 -3 282 10 Q288 12 282 14 Q144 6 5 17Z" fill="#ffc542"/></svg></span></h1>
-<p>Worksheet và slide bài giảng dành cho học sinh tiểu học.</p>
+<p>Phiếu bài tập và slide bài giảng dành cho học sinh tiểu học.</p>
 <form role="search" id="find"><i data-icon="Search"></i><input type="search" id="search" maxlength="100" aria-label="Tìm học liệu" placeholder="Tìm chủ đề, từ vựng, bài học..." autocomplete="off"><button id="clear-search" type="button" aria-label="Xoá từ khoá" hidden><i data-icon="X"></i></button><button class="primary" aria-label="Tìm kiếm"><span>Tìm kiếm</span><i data-icon="Search"></i></button></form>
 </div>
 <img class="fox" src="./fox.webp" alt="" loading="lazy" width="1100" height="555">
@@ -55,15 +56,16 @@
 <div class="tools">
 <div id="types" role="group" aria-label="Loại học liệu">
 <button data-type="all" aria-pressed="true"><i data-icon="LayoutGrid"></i>Tất cả</button>
-<button data-type="worksheet" aria-pressed="false"><i data-icon="FileText"></i>Worksheet</button>
+<button data-type="worksheet" aria-pressed="false"><i data-icon="FileText"></i>Phiếu bài tập</button>
 <button data-type="slide" aria-pressed="false"><i data-icon="Presentation"></i>Slide bài giảng</button>
 </div>
 <div class="filters">
 <label><i data-icon="GraduationCap"></i><select id="level" aria-label="Lớp và trình độ"><option value="">Tất cả cấp độ</option></select><i data-icon="ChevronDown"></i></label>
-<label><i data-icon="BookOpen"></i><select id="series" aria-label="Bộ học liệu"><option value="">Tất cả bộ học liệu</option></select><i data-icon="ChevronDown"></i></label>
+<label><i data-icon="BookOpen"></i><select id="series" aria-label="Sách"><option value="">Tất cả sách</option></select><i data-icon="ChevronDown"></i></label>
 </div>
 </div>
 <div class="result-line"><h2 id="result" aria-live="polite">Đang tải học liệu...</h2><button id="remove" hidden><i data-icon="X"></i>Xoá bộ lọc</button></div>
+<p class="btbt-note">BTBT là bài tập bổ trợ.</p>
 <div id="grid"></div>
 <div id="empty" hidden><i data-icon="SearchX"></i><h3></h3><p></p><button id="reset" class="primary">Xem tất cả học liệu</button></div>
 <div id="pages" role="navigation" aria-label="Phân trang"></div>
@@ -87,13 +89,13 @@
 </div>
 </section>
 </main>
-<footer><div class="wrap"><div><strong>Teacher Hellen</strong><p>Liên hệ về học liệu và lịch học.</p></div>
+<footer><div class="wrap"><div><strong>Teacher Helen</strong><p>Liên hệ về học liệu và lịch học.</p></div>
 <a href="mailto:Englishworksheetworld@gmail.com"><i data-icon="Mail"></i>Englishworksheetworld@gmail.com</a><a target="_blank" href="https://www.facebook.com/ceruleanguyen" rel="noopener noreferrer">Facebook<i data-icon="ArrowUpRight"></i></a>
 </div></footer>
 <dialog id="preview" aria-labelledby="name"><div class="viewer">
 <div class="canvas"><div id="paper"><img alt=""></div><div class="zoom"><button id="zoom-out" aria-label="Thu nhỏ"><i data-icon="Minus"></i></button><button id="fit" aria-label="Vừa khung">100%</button><button id="zoom-in" aria-label="Phóng to"><i data-icon="Plus"></i></button></div></div>
 <div class="details"><button id="close" aria-label="Đóng bản xem thử" autofocus><i data-icon="X"></i></button>
-<div class="eyebrow"></div><h2 id="name"></h2><p id="meta"></p><p id="collection"></p>
+<div class="eyebrow"></div><h2 id="name"></h2><p id="collection"></p><p id="meta"></p><p id="kind-note" class="btbt-note" hidden>BTBT là bài tập bổ trợ.</p>
 <div class="actions"><button id="star"><i data-icon="Bookmark"></i><span>Lưu</span></button><button id="share"><i data-icon="Link"></i>Chép liên kết</button></div>
 <div class="reach"><h3>Bạn muốn nhận bản đầy đủ?</h3><a class="primary" id="email"><i data-icon="Mail"></i>Liên hệ qua email</a><button id="copy-mail" aria-label="Sao chép email">Englishworksheetworld@gmail.com<i data-icon="Copy"></i></button>
 <a class="fb-text" href="https://www.facebook.com/ceruleanguyen" target="_blank" rel="noopener noreferrer">Liên hệ qua Facebook<i data-icon="ArrowUpRight"></i></a></div>
